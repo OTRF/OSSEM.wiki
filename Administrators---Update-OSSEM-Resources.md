@@ -2,6 +2,7 @@
 
 ```
 git submodule update --init --recursive
+git submodule update --remote --merge
 ```
 
 ## Run OSSEM Converter Script
